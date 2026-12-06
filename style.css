@@ -1,0 +1,119 @@
+/* #blockit support: Terms of Use and Privacy Policy */
+
+:root {
+    --blockit-blue: #03a7ff;
+    --blockit-blue-light: #3ad7ff;
+    --ink: #0b1b2b;
+    --muted: #4a5a6a;
+    --link: #0064a8;
+    --background: #ffffff;
+    --surface: #f2f8fd;
+    --border: #d6e6f3;
+    color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --ink: #e8f1f8;
+        --muted: #a9b9c8;
+        --link: #5fd0ff;
+        --background: #0a121a;
+        --surface: #111d28;
+        --border: #22384b;
+    }
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+}
+
+a { color: var(--link); }
+
+header {
+    background: linear-gradient(135deg, var(--blockit-blue), var(--blockit-blue-light));
+    color: #04202f; /* Dark on the blues, which are too light for white text */
+}
+
+header .inner {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 20px 24px;
+}
+
+header a {
+    color: inherit;
+    font-weight: 700;
+    font-size: 20px;
+    text-decoration: none;
+    letter-spacing: -0.01em;
+}
+
+main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 24px 48px;
+}
+
+h1 {
+    font-size: 34px;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin: 0 0 4px;
+}
+
+h2 {
+    font-size: 20px;
+    margin: 32px 0 8px;
+}
+
+.updated {
+    color: var(--muted);
+    font-size: 15px;
+    margin: 0 0 24px;
+}
+
+.cards {
+    list-style: none;
+    padding: 0;
+    margin: 24px 0 0;
+    display: grid;
+    gap: 12px;
+}
+
+.cards a {
+    display: block;
+    padding: 18px 20px;
+    border-radius: 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    text-decoration: none;
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.cards a:hover { border-color: var(--blockit-blue); }
+
+.cards span {
+    display: block;
+    color: var(--muted);
+    font-weight: 400;
+    font-size: 15px;
+}
+
+footer {
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 15px;
+}
+
+footer .inner {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 20px 24px 32px;
+}
